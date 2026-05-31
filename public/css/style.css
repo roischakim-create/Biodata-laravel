@@ -1,0 +1,73 @@
+body {
+    background-color: #f7f7fb;
+    color: #111827;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.hero {
+    background-color: #f8f8ff;
+}
+
+.hero h1 {
+    font-weight: 800;
+    font-size: 42px;
+}
+
+.hero p {
+    color: #4b5563;
+    line-height: 1.7;
+}
+
+.profile-img {
+    width: 330px;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 8px solid white;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+}
+
+.skills {
+    background-color: #f1f2f4;
+}
+
+.skills h2,
+.education h2 {
+    font-weight: 800;
+}
+
+.skill-item {
+    display: inline-block;
+    background-color: white;
+    border: 1px solid #d1d5db;
+    border-radius: 999px;
+    padding: 10px 20px;
+    margin: 8px;
+    font-size: 14px;
+}
+
+.education-list {
+    border-left: 2px solid #9ca3af;
+    padding-left: 30px;
+}
+
+.education-list h5 {
+    font-weight: 800;
+    margin-top: 25px;
+}
+
+.education-list p {
+    color: #6b7280;
+}
+
+footer {
+    font-size: 14px;
+}
+
+footer a {
+    text-decoration: none;
+}
